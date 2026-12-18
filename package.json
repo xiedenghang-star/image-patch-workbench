@@ -1,0 +1,23 @@
+{
+  "name": "image-patch-workbench",
+  "version": "0.8.1",
+  "description": "A desktop workbench for non-destructive, region-based AI image editing.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "desktop.mjs",
+  "scripts": {
+    "build": "vite build",
+    "start": "node server.mjs",
+    "desktop": "electron .",
+    "package:windows": "npm run build && node scripts/package-windows.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "vite": "^7.3.0"
+  }
+}

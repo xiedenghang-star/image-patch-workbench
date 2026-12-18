@@ -1,0 +1,12 @@
+/node_modules/
+/dist/
+/release/
+/.vite/
+.env
+.env.*
+*.local
+*.log
+*.patch
+*.dpapi
+hergem-key.bin
+prompt-library.json
